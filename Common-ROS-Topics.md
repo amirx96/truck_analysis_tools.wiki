@@ -45,4 +45,23 @@ GPS Data. Latitude, Longitude, Altitude. Straight Forward.
 
 correct GPS data from IMU. Sane Latitude, Longitude, and Altitude. 
 
+## novatel_data_inspvax
+
+Includes corrected GPS data (I believe) + IMU data.
+
+| Field Name       | Desc                  | Units                      |
+|------------------|-----------------------|----------------------------|
+| Rosbag Timestamp | Time                  | epoch time in nano seconds |
+| Latitude         | Earth Lat.            | Deg                        |
+| Longitude        | Earth Long.           | Deg                        |
+| Altitude         | Earth Alt.            | Deg                        |
+| North Velocity   | North facing velocity | m/s                        |
+| East Velocity    | East facing velocity  | m/s                        |
+| Up Velocity      | Up facing velocity    | m/s                        |
+| roll             | see doc               | see doc                    |
+| pitch            | see doc               | see doc                    |
+| azimuth          | see doc               | see doc                    |
+
+See Doc: [Novatel Website](https://www.novatel.com/solutions/attitude/)
+
 

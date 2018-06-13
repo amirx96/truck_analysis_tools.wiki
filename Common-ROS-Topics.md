@@ -64,4 +64,14 @@ Includes corrected GPS data (I believe) + IMU data.
 
 See Doc: [Novatel Website](https://www.novatel.com/solutions/attitude/)
 
+## _pacmod_as_rx_accel_cmd
+
+Commanded Throttle Input to vehicle. Main data is in f64_cmd. Rarely used, better topic is _pacmod_parsed_tx_accel_rpt.
+
+
+
+
+
+
+
 
